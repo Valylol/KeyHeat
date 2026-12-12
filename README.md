@@ -2,11 +2,9 @@
 
 Live keyboard heatmap for Windows.
 
-![KeyHeat with sample gaming counts](preview.png)
-
 ## Use it
 
-Open KeyHeat and press a few keys. Unused keys stay charcoal. The busiest keys turn bright amber. Colors scale to your busiest key.
+Open KeyHeat and press a few keys. Unused keys stay black. The most used keys turn bright orange. Colors scale to your most used key.
 
 - **Total keypresses** counts presses on the 87 displayed keys. Holding a key counts once.
 - **Most used** and **least used** compare keys with at least one press. Ties go to the first key in keyboard order, starting at Esc. Both cards can show the same key.
