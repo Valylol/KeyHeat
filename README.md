@@ -1,16 +1,16 @@
 # KeyHeat
 
-A live keyboard heatmap for Windows, built with Python and PySide6. See which keys you lean on during a game or a coding session.
+Live keyboard heatmap for Windows.
 
 ![KeyHeat with sample gaming counts](preview.png)
 
 ## Use it
 
-Open KeyHeat and press a few keys. Purple keys have fewer presses and orange keys have the most. Colors scale to your busiest key.
+Open KeyHeat and press a few keys. Unused keys stay charcoal. The busiest keys turn bright amber. Colors scale to your busiest key.
 
 - **Total keypresses** counts presses on the 87 displayed keys. Holding a key counts once.
 - **Most used** and **least used** compare keys with at least one press. Ties go to the first key in keyboard order, starting at Esc. Both cards can show the same key.
-- **Count in other apps** is off by default. Turn it on to count while gaming, typing elsewhere or using another window. With it on, even presses in sensitive fields can affect the counts. Switch it off before typing anything private.
+- **Count in other apps** is off by default. Click the checkbox or press F6 then Space to count while gaming, typing elsewhere or using another window. With it on, even presses in sensitive fields can affect the counts. Switch it off before typing anything private.
 
 KeyHeat uses Windows Raw Input. It keeps counters and the set of currently held keys in memory. It does not collect text, save a sequence of presses, write statistics to disk or send them anywhere. Close the window to clear the session.
 
